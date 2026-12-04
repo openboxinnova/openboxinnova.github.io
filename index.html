@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenBox Innova | Soluciones y servicios de TI</title>
+<meta name="description" content="OpenBox Innova SAS: soluciones, servicios y productos de TI para entidades públicas, empresas y el sector financiero. Estrategia y gobierno de TI, datos e IA, desarrollo de software, infraestructura, ciberseguridad, finanzas abiertas y core bancario.">
+<meta property="og:title" content="OpenBox Innova | Soluciones y servicios de TI">
+<meta property="og:description" content="Abrimos la caja de la innovación para su organización. Estrategia, datos e IA, software, infraestructura y ciberseguridad con un solo aliado.">
+<meta property="og:image" content="https://www.openboxinnova.com/openbox-logo-512.png">
+<meta property="og:url" content="https://www.openboxinnova.com/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="openbox-logo-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b2545;--navy2:#13315c;--teal:#14b8a6;--teal-d:#0d9488;--teal-l:#5eead4;--ink:#14213d;--muted:#5b6678;--line:#e2e8f0;--soft:#f4f7fb;--white:#fff;--hh:72px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:#fff}
+body{font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:16px}
+section,header.hero{scroll-margin-top:var(--hh)}
+section{background:var(--white);padding:88px 0}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-d);margin-bottom:10px}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.07;font-weight:800;letter-spacing:-.025em}
+h2{font-size:clamp(26px,3.4vw,40px);line-height:1.17;font-weight:800;letter-spacing:-.015em;margin-bottom:14px}
+h3{font-size:18px;font-weight:700;margin-bottom:8px}
+.lead{font-size:18px;color:var(--muted);max-width:720px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:8px;font-weight:700;text-decoration:none;font-size:15px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+.btn-teal{background:var(--teal);color:#04201d}
+.btn-teal:hover{background:#2dd4bf}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+
+/* sticky header */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--hh);display:flex;align-items:center;transition:background .25s,box-shadow .25s}
+.site-header.scrolled{background:rgba(11,37,69,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand svg{width:42px;height:42px}
+.brand b{font-size:20px;font-weight:800;letter-spacing:-.01em}
+.brand span{font-weight:500;color:var(--teal-l)}
+.nav{display:flex;gap:28px;align-items:center}
+.nav a{color:#d5e1f1;text-decoration:none;font-weight:600;font-size:15px}
+.nav a:hover{color:#fff}
+.nav a.btn{padding:10px 20px;font-size:14px;color:#04201d}
+.menu-btn{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:6px}
+.menu-btn svg{width:28px;height:28px}
+
+/* hero */
+.hero{background:radial-gradient(1200px 600px at 85% 30%,rgba(20,184,166,.22),transparent 60%),linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:calc(var(--hh) + 64px) 0 80px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero .eyebrow{color:var(--teal-l)}
+.hero p{color:#cfdbec;font-size:19px;max-width:620px;margin:22px 0 32px}
+.hero h1 em{font-style:normal;color:var(--teal-l)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art svg{width:100%;height:auto}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:64px;padding-top:32px;border-top:1px solid rgba(255,255,255,.15)}
+.stats b{display:block;font-size:26px;color:#fff;font-weight:800}
+.stats span{font-size:14px;color:#a9bdd8}
+
+/* about */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.photo{position:relative}
+.photo img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:0 20px 50px rgba(11,37,69,.18)}
+.photo .badge{position:absolute;left:-18px;bottom:-22px;background:#fff;border-radius:12px;padding:16px 20px;box-shadow:0 12px 30px rgba(11,37,69,.16);display:flex;gap:12px;align-items:center}
+.photo .badge b{font-size:24px;color:var(--teal-d);font-weight:800}
+.photo .badge span{font-size:13px;color:var(--muted);line-height:1.3}
+.values{display:grid;gap:14px;margin-top:26px}
+.value{border-left:3px solid var(--teal);padding:2px 0 2px 16px}
+.value h3{font-size:16px;margin-bottom:2px}
+.value p{color:var(--muted);font-size:15px}
+
+/* services */
+.bg-soft{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 14px 34px rgba(11,37,69,.10);transform:translateY(-3px)}
+.ic{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#e6fbf8,#e3eefc);color:var(--teal-d);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.ic svg{width:26px;height:26px}
+.card ul{list-style:none;color:var(--muted);font-size:14.5px}
+.card li{padding:6px 0 6px 18px;border-top:1px solid var(--line);position:relative}
+.card li:before{content:"";position:absolute;left:2px;top:15px;width:6px;height:6px;border-radius:50%;background:var(--teal)}
+.card li:first-child{border-top:0}
+.card.cta{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border:0;display:flex;flex-direction:column;justify-content:center}
+.card.cta p{color:#cfdbec;font-size:15px;margin-bottom:18px}
+
+/* method */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:40px}
+.step{background:var(--soft);border-radius:14px;padding:26px}
+.step .n{width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--teal-l);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.step p{color:var(--muted);font-size:15px}
+
+/* certifications */
+.certs{background:linear-gradient(rgba(7,26,51,.88),rgba(7,26,51,.92)),url("https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1800&q=60") center/cover;color:#fff}
+.certs .eyebrow{color:var(--teal-l)}
+.certs .lead{color:#c3d2e6}
+.badges{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:36px}
+.cbadge{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);border-radius:14px;padding:22px 16px;text-align:center}
+.cbadge svg{width:34px;height:34px;color:var(--teal-l);margin:0 auto 10px}
+.cbadge b{display:block;font-size:18px}
+.cbadge span{font-size:13px;color:#a9bdd8}
+
+/* sectors */
+.sectors{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.sector{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.sector .tags{margin-top:auto;padding-top:16px}
+.sector .body{display:flex;flex-direction:column;flex:1}
+.sector ul.fin{list-style:none;color:var(--muted);font-size:14.5px;margin-top:12px}
+.sector ul.fin li{padding:5px 0 5px 18px;position:relative;border-top:1px solid var(--line)}
+.sector ul.fin li:first-child{border-top:0}
+.sector ul.fin li:before{content:"";position:absolute;left:2px;top:14px;width:6px;height:6px;border-radius:50%;background:var(--teal)}
+.sector img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.sector .body{padding:26px}
+.sector p{color:var(--muted);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{font-size:13px;background:#e9fbf8;border:1px solid #c6f1ea;padding:4px 10px;border-radius:99px;color:var(--teal-d);font-weight:600}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:36px}
+.why div{padding-top:18px;border-top:3px solid var(--teal)}
+.why p{color:var(--muted);font-size:15px}
+
+/* contact */
+.contact{background:linear-gradient(rgba(11,37,69,.92),rgba(11,37,69,.95)),url("https://images.unsplash.com/photo-1568632234157-ce7aecd03d0d?auto=format&fit=crop&w=1800&q=60") center/cover;color:#fff}
+.contact .eyebrow{color:var(--teal-l)}
+.contact .lead{color:#c9d6ea}
+.cgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;margin-top:36px;align-items:stretch}
+.formcard{background:#fff;color:var(--ink);border-radius:16px;padding:32px}
+.formcard p{color:var(--muted);margin:6px 0 22px}
+.formcard ul{list-style:none;margin-bottom:24px;color:var(--muted);font-size:15px}
+.formcard li{padding:4px 0 4px 26px;position:relative}
+.formcard li:before{content:"✓";position:absolute;left:0;color:var(--teal-d);font-weight:800}
+.clist{display:grid;gap:14px}
+.citem{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:20px 22px;text-decoration:none;display:flex;gap:16px;align-items:center}
+.citem .ci{width:44px;height:44px;border-radius:10px;background:rgba(20,184,166,.18);color:var(--teal-l);display:flex;align-items:center;justify-content:center;flex:none}
+.citem .ci svg{width:22px;height:22px}
+.citem small{display:block;color:var(--teal-l);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px}
+.citem b{font-size:16.5px;font-weight:600;word-break:break-word}
+footer{background:#071a33;color:#8796ad;font-size:13px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+footer .fb{display:flex;align-items:center;gap:10px;color:#cbd5e1;font-weight:600}
+footer .fb svg{width:26px;height:26px}
+.totop{color:var(--teal-l);text-decoration:none;font-weight:600}
+.credit{font-size:11px;color:#5d6d85}
+
+/* floating whatsapp */
+.wa-float{position:fixed;right:22px;bottom:84px;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.28);z-index:60;transition:transform .15s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:32px;height:32px;color:#fff}
+
+@media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:920px){
+  .menu-btn{display:block}
+  .nav{position:fixed;top:var(--hh);left:0;right:0;background:rgba(11,37,69,.97);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px;display:none;box-shadow:0 12px 24px rgba(0,0,0,.25)}
+  .nav.open{display:flex}
+  .nav a{padding:14px 4px;border-bottom:1px solid rgba(255,255,255,.08);font-size:16px}
+  .nav a.btn{margin-top:14px;justify-content:center;border-bottom:0}
+  .site-header.menu-open{background:rgba(11,37,69,.97)}
+  .hero-grid,.two,.cgrid{grid-template-columns:1fr;gap:40px}
+  .hero-art{max-width:380px}
+  .grid{grid-template-columns:1fr 1fr}
+  .sectors{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .badges{grid-template-columns:repeat(3,1fr)}
+  .why{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  :root{--hh:64px}
+  .wrap{padding:0 18px}
+  section{padding:64px 0}
+  .hero{padding:calc(var(--hh) + 40px) 0 60px}
+  .brand svg{width:36px;height:36px}
+  .brand b{font-size:18px}
+  .grid,.steps,.sectors{grid-template-columns:1fr}
+  .badges{grid-template-columns:1fr 1fr}
+  .photo .badge{left:12px;bottom:-18px}
+  .wa-float{right:16px;bottom:76px;width:54px;height:54px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f7dd1"/><stop offset="1" stop-color="#1e4f8f"/></linearGradient>
+    <linearGradient id="gR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0d8277"/></linearGradient>
+    <symbol id="logo" viewBox="0 0 48 48">
+      <circle cx="24" cy="5" r="2.2" fill="#5eead4"/>
+      <circle cx="17.5" cy="9" r="1.5" fill="#5eead4" opacity=".75"/>
+      <circle cx="30.5" cy="9" r="1.5" fill="#5eead4" opacity=".75"/>
+      <path d="M8 21 L24 13 L13 6 L2 13 Z" fill="#60a5fa"/>
+      <path d="M40 21 L24 13 L35 6 L46 13 Z" fill="#5eead4"/>
+      <path d="M8 21 L24 13 L40 21 L24 29 Z" fill="#071a33"/>
+      <path d="M8 21 L24 29 L24 45 L8 37 Z" fill="url(#gL)"/>
+      <path d="M40 21 L24 29 L24 45 L40 37 Z" fill="url(#gR)"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="site-header" id="siteHeader">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><svg><use href="#logo"/></svg><b>OpenBox <span>Innova</span></b></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#metodo">Método</a><a href="#certificaciones">Certificaciones</a><a href="#sectores">Sectores</a><a class="btn btn-teal" href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Soluciones, servicios y productos de TI</div>
+        <h1>Abrimos la caja de la <em>innovación</em> para su organización</h1>
+        <p>Acompañamos a entidades públicas, empresas privadas y al sector financiero en su transformación digital: estrategia, datos e inteligencia artificial, software, infraestructura y ciberseguridad con un solo aliado.</p>
+        <div class="btns">
+          <a class="btn btn-teal" href="https://docs.google.com/forms/d/e/1FAIpQLScICf_cMTFmF8uS5xFrGTw6KsVmCEqySel5061goQpL2Huh4w/viewform" target="_blank" rel="noopener">Solicitar una reunión
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="https://wa.me/573002120981" target="_blank" rel="noopener">Escríbanos por WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 380">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="40%" r="50%"><stop offset="0" stop-color="#5eead4" stop-opacity=".55"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+          </defs>
+          <ellipse cx="210" cy="150" rx="170" ry="120" fill="url(#glow)"/>
+          <g stroke="#5eead4" stroke-opacity=".55" stroke-width="1.5">
+            <line x1="210" y1="150" x2="120" y2="70"/><line x1="210" y1="150" x2="300" y2="60"/>
+            <line x1="210" y1="150" x2="210" y2="30"/><line x1="120" y1="70" x2="60" y2="110"/>
+            <line x1="300" y1="60" x2="365" y2="105"/><line x1="210" y1="30" x2="300" y2="60"/>
+            <line x1="120" y1="70" x2="210" y2="30"/>
+          </g>
+          <g fill="#5eead4"><circle cx="120" cy="70" r="7"/><circle cx="300" cy="60" r="7"/><circle cx="210" cy="30" r="8"/></g>
+          <g fill="#93c5fd"><circle cx="60" cy="110" r="5"/><circle cx="365" cy="105" r="5"/></g>
+          <g font-family="Inter,Arial" font-size="12" font-weight="700" fill="#cfe9ff" text-anchor="middle">
+            <text x="120" y="52">DATOS</text><text x="300" y="42">NUBE</text><text x="210" y="13">IA</text>
+            <text x="52" y="132">SEGURIDAD</text><text x="372" y="127">SOFTWARE</text>
+          </g>
+          <path d="M120 190 L210 145 L150 105 L60 150 Z" fill="#60a5fa"/>
+          <path d="M300 190 L210 145 L270 105 L360 150 Z" fill="#5eead4"/>
+          <path d="M120 190 L210 145 L300 190 L210 235 Z" fill="#071a33"/>
+          <path d="M120 190 L210 235 L210 345 L120 300 Z" fill="url(#gL)"/>
+          <path d="M300 190 L210 235 L210 345 L300 300 Z" fill="url(#gR)"/>
+          <path d="M210 235 L210 345" stroke="#ffffff" stroke-opacity=".25"/>
+        </svg>
+      </div>
+    </div>
+    <div class="stats">
+      <div><b>7</b><span>líneas de servicio integradas</span></div>
+      <div><b>+14 años</b><span>de experiencia del equipo</span></div>
+      <div><b>3 sectores</b><span>público, privado y financiero</span></div>
+      <div><b>5</b><span>certificaciones internacionales</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="nosotros">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">Quiénes somos</div>
+      <h2>Una empresa colombiana de tecnología e innovación</h2>
+      <p class="lead">OpenBox Innova acompaña a entidades públicas, empresas privadas y entidades financieras en su transformación digital. Definimos la estrategia, construimos las soluciones y las mantenemos en operación.</p>
+      <div class="values">
+        <div class="value"><h3>Misión</h3><p>Ayudar a las organizaciones a usar la tecnología con criterio, para que presten mejores servicios y tomen mejores decisiones.</p></div>
+        <div class="value"><h3>Visión</h3><p>Ser en 2030 un aliado de referencia en transformación digital para el Estado y las empresas en Colombia y la región.</p></div>
+        <div class="value"><h3>Cómo trabajamos</h3><p>Con metas medibles, comunicación clara y uso responsable de la tecnología y los datos.</p></div>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1100&q=70" alt="Equipo de trabajo en una sesión de proyecto" loading="lazy">
+      <div class="badge"><b>360°</b><span>De la estrategia<br>a la operación</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios" class="bg-soft">
+  <div class="wrap">
+    <div class="eyebrow">Servicios</div>
+    <h2>Lo que normalmente se contrata por separado, en un solo equipo</h2>
+    <p class="lead">Siete líneas de servicio que se combinan según lo que necesite su organización.</p>
+    <div class="grid">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div>
+        <h3>Estrategia y gobierno de TI</h3><ul><li>Arquitectura empresarial (TOGAF, MRAE)</li><li>Plan Estratégico de TI (PETI)</li><li>Capacidades de TI</li><li>Gestión de la demanda</li><li>PMO e interventoría TI</li></ul></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10M9.5 21V10M14.5 21V10M19 21V10"/><path d="M2 10 12 3l10 7z"/></svg></div>
+        <h3>Transformación y gobierno digital</h3><ul><li>Política de Gobierno Digital</li><li>Interoperabilidad</li><li>Servicios ciudadanos digitales</li><li>Territorios y ciudades inteligentes</li><li>Gestión del cambio</li></ul></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 9.5h5v5h-5z"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div>
+        <h3>Datos e inteligencia artificial</h3><ul><li>Gobierno y calidad de datos</li><li>Analítica e inteligencia de negocio</li><li>IA generativa y agentes</li><li>Automatización de procesos (RPA)</li><li>IA responsable</li></ul></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
+        <h3>Desarrollo de soluciones</h3><ul><li>Fábrica de software</li><li>Implementación de CRM</li><li>Integración de sistemas y APIs</li><li>Ecosistema Google: Workspace, Cloud, AppSheet</li></ul></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/></svg></div>
+        <h3>Infraestructura y operación</h3><ul><li>Mesa de servicios de infraestructura</li><li>Nube y migración</li><li>Licenciamiento</li><li>Renta de equipos de microinformática</li><li>Talento TI por demanda</li></ul></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Ciberseguridad</h3><ul><li>Seguridad de la información (ISO 27001, MSPI)</li><li>Análisis de riesgos</li><li>Protección de datos personales</li><li>Continuidad del negocio</li></ul></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div>
+        <h3>Innovación y formación</h3><ul><li>Laboratorios de innovación</li><li>Diseño de servicios</li><li>Retos de innovación abierta</li><li>Formación en habilidades digitales</li></ul></div>
+      <div class="card cta"><h3>¿No sabe por dónde empezar?</h3><p>Agendemos un diagnóstico inicial sin costo y le proponemos una hoja de ruta.</p>
+        <a class="btn btn-teal" href="https://docs.google.com/forms/d/e/1FAIpQLScICf_cMTFmF8uS5xFrGTw6KsVmCEqySel5061goQpL2Huh4w/viewform" target="_blank" rel="noopener">Solicitar diagnóstico</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="metodo">
+  <div class="wrap">
+    <div class="eyebrow">Nuestro método</div>
+    <h2>De la idea a la operación</h2>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Diagnóstico</h3><p>Entendemos el contexto, los procesos y las capacidades actuales.</p></div>
+      <div class="step"><div class="n">02</div><h3>Diseño</h3><p>Definimos la arquitectura, la hoja de ruta y los indicadores.</p></div>
+      <div class="step"><div class="n">03</div><h3>Implementación</h3><p>Construimos e integramos por fases, con entregas verificables.</p></div>
+      <div class="step"><div class="n">04</div><h3>Operación y mejora</h3><p>Acompañamos la operación, medimos resultados y ajustamos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="certificaciones" class="certs">
+  <div class="wrap">
+    <div class="eyebrow">Certificaciones del equipo</div>
+    <h2>Buenas prácticas internacionales en cada proyecto</h2>
+    <p class="lead">Nuestro equipo está certificado en los marcos de referencia que exigen las entidades y empresas más rigurosas.</p>
+    <div class="badges">
+      <div class="cbadge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg><b>TOGAF</b><span>Arquitectura empresarial</span></div>
+      <div class="cbadge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg><b>ITIL</b><span>Gestión de servicios de TI</span></div>
+      <div class="cbadge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><rect x="9" y="10" width="6" height="5" rx="1"/><path d="M10 10V8.5a2 2 0 0 1 4 0V10"/></svg><b>ISO 27001</b><span>Seguridad de la información</span></div>
+      <div class="cbadge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 14l2 2 4-4"/></svg><b>PMP</b><span>Gestión de proyectos</span></div>
+      <div class="cbadge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3"/><path d="M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg><b>Scrum</b><span>Agilidad</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="sectores" class="bg-soft">
+  <div class="wrap">
+    <div class="eyebrow">A quién servimos</div>
+    <h2>Sector público, privado y financiero</h2>
+    <div class="sectors">
+      <div class="sector"><img src="https://images.unsplash.com/photo-1568632234157-ce7aecd03d0d?auto=format&fit=crop&w=1100&q=70" alt="Vista de Bogotá con los cerros orientales" loading="lazy">
+        <div class="body"><h3>Entidades públicas</h3><p>Entidades del orden nacional, distrital y territorial que modernizan sus servicios al ciudadano.</p>
+        <ul class="fin"><li>Política de Gobierno Digital y PETI</li><li>Arquitectura empresarial (MRAE)</li><li>Seguridad y privacidad de la información (MSPI)</li><li>Interoperabilidad y servicios ciudadanos digitales</li><li>Territorios y ciudades inteligentes</li></ul></div></div>
+      <div class="sector"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1100&q=70" alt="Equipo de trabajo colaborando con portátiles" loading="lazy">
+        <div class="body"><h3>Empresas privadas</h3><p>Pymes y grandes empresas que quieren ordenar su tecnología y crecer con eficiencia.</p>
+        <ul class="fin"><li>CRM y gestión comercial</li><li>Analítica de datos e inteligencia artificial</li><li>Automatización de procesos</li><li>Nube y mesa de servicios</li><li>Ciberseguridad y continuidad del negocio</li></ul></div></div>
+      <div class="sector"><img src="https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=1100&q=70" alt="Persona usando banca digital en el móvil y el portátil" loading="lazy">
+        <div class="body"><h3>Sector financiero y bancario</h3><p>Bancos, cooperativas financieras y fintech que modernizan su tecnología y cumplen la regulación.</p>
+        <ul class="fin"><li>Finanzas abiertas (Open Finance) y APIs</li><li>Cumplimiento regulatorio</li><li>Modernización del core bancario</li><li>Ciclo de vida del crédito: originación, scoring y cobranza</li><li>Auditorías y gestión de riesgos</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="porque">
+  <div class="wrap">
+    <div class="eyebrow">Por qué OpenBox Innova</div>
+    <h2>Un aliado que entiende el negocio y la tecnología</h2>
+    <div class="why">
+      <div><h3>Experiencia en el Estado</h3><p>Conocemos la normativa y los marcos de referencia del sector público colombiano.</p></div>
+      <div><h3>Un solo interlocutor</h3><p>Estrategia, desarrollo, infraestructura y seguridad coordinados por el mismo equipo.</p></div>
+      <div><h3>Resultados medibles</h3><p>Cada proyecto tiene metas e indicadores acordados desde el inicio.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contacto</div>
+    <h2>Cuéntenos su reto</h2>
+    <p class="lead">Le responderemos en menos de un día hábil.</p>
+    <div class="cgrid">
+      <div class="formcard">
+        <h3 style="font-size:22px">Solicite una reunión</h3>
+        <p>Complete el formulario en menos de 2 minutos.</p>
+        <ul><li>Diagnóstico inicial sin costo</li><li>Propuesta adaptada a su organización</li><li>Atención directa del equipo directivo</li></ul>
+        <a class="btn btn-teal" href="https://docs.google.com/forms/d/e/1FAIpQLScICf_cMTFmF8uS5xFrGTw6KsVmCEqySel5061goQpL2Huh4w/viewform" target="_blank" rel="noopener">Abrir formulario de contacto
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="clist">
+        <a class="citem" href="https://wa.me/573002120981" target="_blank" rel="noopener"><div class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></div><div><small>WhatsApp</small><b>+57 300 212 0981</b></div></a>
+        <a class="citem" href="mailto:ceo@openboxinnova.com"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></div><div><small>Correo</small><b>ceo@openboxinnova.com</b></div></a>
+        <div class="citem"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><small>Ubicación</small><b>Bogotá D.C., Colombia</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fb"><svg><use href="#logo"/></svg>OpenBox Innova SAS</div>
+    <span>© 2026 OpenBox Innova SAS · Bogotá, Colombia · openboxinnova.com</span>
+    <a class="totop" href="#inicio">↑ Volver arriba</a>
+    <span class="credit">Fotografías: Unsplash</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/573002120981" target="_blank" rel="noopener" aria-label="Escríbanos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+(function(){
+  var h=document.getElementById('siteHeader'),btn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+  function onScroll(){h.classList.toggle('scrolled',window.scrollY>20);}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  btn.addEventListener('click',function(){var o=nav.classList.toggle('open');h.classList.toggle('menu-open',o);btn.setAttribute('aria-expanded',o);});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');h.classList.remove('menu-open');btn.setAttribute('aria-expanded','false');});});
+})();
+</script>
+</body>
+</html>
