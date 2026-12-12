@@ -17,7 +17,7 @@
 :root{
   --ink:#152847;--ink2:#1F2937;--muted:#5B6678;--line:#E3E9F1;
   --bg:#FFFFFF;--soft:#F5F8FC;--tint:#EAF8F6;
-  --teal:#12AA99;--teal-d:#0E8C7E;--teal-dd:#0B6F64;--teal-l:#5EEAD4;--blue:#2B71C0;--blue-l:#60A5FA;
+  --teal:#12AA99;--teal-d:#0E8C7E;--teal-dd:#0B6F64;--blue:#2B71C0;
   --hh:72px
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -41,6 +41,8 @@ h3{font-size:19px;font-weight:700;margin-bottom:8px;color:var(--ink)}
 .btn-primary:hover{background:var(--teal-dd)}
 .btn-outline{border:1.5px solid var(--line);color:var(--ink);background:#fff}
 .btn-outline:hover{border-color:var(--teal)}
+.ic{width:48px;height:48px;border-radius:12px;background:var(--tint);color:var(--teal-d);display:flex;align-items:center;justify-content:center;flex:none}
+.ic svg{width:26px;height:26px}
 
 /* header */
 .site-header{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--hh);display:flex;align-items:center;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .25s,box-shadow .25s}
@@ -64,82 +66,33 @@ h3{font-size:19px;font-weight:700;margin-bottom:8px;color:var(--ink)}
 .hero p.sub{color:var(--muted);font-size:19px;max-width:620px;margin:22px 0 30px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .hero-art svg{width:100%;height:auto}
-.fronts-strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-.fronts-strip span{font-size:13.5px;font-weight:600;color:var(--ink);background:var(--soft);border:1px solid var(--line);padding:6px 12px;border-radius:99px}
-.fronts-strip span b{color:var(--teal-d)}
 
-/* problem -> solution */
-.ps{display:grid;gap:14px;margin-top:36px}
-.ps-row{display:grid;grid-template-columns:1fr 56px 1fr;align-items:stretch;gap:0}
-.ps-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px}
-.ps-card small{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
-.ps-card.prob small{color:#B4534A}
-.ps-card.sol{background:var(--tint);border-color:#C6EEE8}
-.ps-card.sol small{color:var(--teal-d)}
-.ps-card h3{margin-bottom:4px}
-.ps-card p{color:var(--muted);font-size:15px}
-.ps-arrow{display:flex;align-items:center;justify-content:center;color:var(--teal-d)}
-.ps-arrow svg{width:26px;height:26px}
-
-/* about */
-.two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.photo{position:relative}
-.photo img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:0 20px 50px rgba(21,40,71,.14)}
-.photo .badge{position:absolute;left:-18px;bottom:-22px;background:#fff;border-radius:12px;padding:16px 20px;box-shadow:0 12px 30px rgba(21,40,71,.14);display:flex;gap:12px;align-items:center}
-.photo .badge b{font-size:22px;color:var(--teal-d);font-weight:800}
-.photo .badge span{font-size:13px;color:var(--muted);line-height:1.3}
-.principles{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
-.principle{background:var(--soft);border-radius:12px;padding:18px}
-.principle .n{font-size:13px;font-weight:800;color:var(--teal-d);margin-bottom:4px}
-.principle h3{font-size:16px;margin-bottom:4px}
-.principle p{color:var(--muted);font-size:14.5px}
-
-/* flow */
-.flow{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr;align-items:center;margin-top:36px}
-.flow-step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;text-align:left;height:100%}
-.flow-step .ic{margin-bottom:14px}
-.flow-step .num{font-size:13px;font-weight:800;color:var(--teal-d)}
-.flow-step p{color:var(--muted);font-size:15px}
-.flow-arrow{display:flex;justify-content:center;color:var(--teal)}
-.flow-arrow svg{width:24px;height:24px}
-.ic{width:48px;height:48px;border-radius:12px;background:var(--tint);color:var(--teal-d);display:flex;align-items:center;justify-content:center}
-.ic svg{width:26px;height:26px}
+/* reto -> frente */
+.fit{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.fit-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.fit-prob small{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#B4534A;margin-bottom:2px}
+.fit-prob p{color:var(--muted);font-size:15px}
+.fit-sol{border-top:1px dashed var(--line);padding-top:14px;display:flex;gap:14px;align-items:flex-start}
+.fit-sol .num{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--teal-d);text-transform:uppercase}
+.fit-sol h3{font-size:18px;margin:2px 0 4px}
+.fit-sol p{color:var(--ink2);font-size:15px}
 
 /* fronts */
 .front{display:grid;grid-template-columns:.9fr 1.6fr;gap:40px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:36px;margin-top:28px}
 .front-head .num{font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--teal-d);text-transform:uppercase;margin-bottom:10px}
 .front-head h3{font-size:24px;line-height:1.25;margin-bottom:8px}
-.front-head .tag{font-style:italic;color:var(--ink);margin-bottom:16px}
-.front-head .solves{font-size:15px;color:var(--muted);background:var(--soft);border-radius:10px;padding:14px 16px}
-.front-head .solves b{color:var(--ink)}
+.front-head .tag{font-style:italic;color:var(--ink)}
 .front-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.front-col h4{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.front-col h4{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:4px;display:flex;align-items:center;gap:8px}
 .front-col h4 i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--teal)}
 .front-col:nth-child(2) h4 i{background:var(--blue)}
 .front-col:nth-child(3) h4 i{background:var(--ink)}
-.front-col ul{list-style:none;color:var(--muted);font-size:14.5px}
+.front-col .kind{font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.front-col ul{list-style:none;color:var(--ink2);font-size:14.5px}
 .front-col li{padding:7px 0;border-top:1px solid var(--line)}
 .front-col li:first-child{border-top:0}
 .front-result{grid-column:2;font-size:14.5px;color:var(--teal-dd);background:var(--tint);border-radius:10px;padding:12px 16px;margin-top:-8px}
 .front-result b{letter-spacing:.06em;font-size:12px;text-transform:uppercase;margin-right:6px}
-
-/* offer matrix */
-.matrix{width:100%;border-collapse:separate;border-spacing:0;margin-top:36px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.matrix th,.matrix td{padding:18px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:15px}
-.matrix tr:last-child td{border-bottom:0}
-.matrix thead th{background:var(--soft);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
-.matrix thead th:not(:first-child){color:var(--teal-d)}
-.matrix td:first-child{width:22%}
-.matrix td:first-child b{display:block;color:var(--ink);font-size:16px}
-.matrix td:first-child span{color:var(--muted);font-size:13.5px}
-.matrix td{color:var(--ink2)}
-.matrix-wrap{overflow-x:auto}
-
-/* method */
-.method{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px;counter-reset:m}
-.mstep{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
-.mstep .n{width:40px;height:40px;border-radius:50%;background:var(--tint);color:var(--teal-d);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
-.mstep p{color:var(--muted);font-size:15px}
 
 /* sectors */
 .sectors{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
@@ -152,15 +105,16 @@ h3{font-size:19px;font-weight:700;margin-bottom:8px;color:var(--ink)}
 .sector li:first-child{border-top:0}
 .sector li:before{content:"";position:absolute;left:2px;top:16px;width:7px;height:7px;border-radius:50%;background:var(--teal)}
 
-/* why */
-.why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px}
-.why-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
-.why-item .n{font-size:13px;font-weight:800;color:var(--teal-d);margin-bottom:8px}
-.why-item h3{font-size:17px;margin-bottom:4px}
+/* about + why */
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
+.photo img{border-radius:16px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 20px 50px rgba(21,40,71,.14)}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.why-item{background:var(--soft);border-radius:12px;padding:20px}
+.why-item h3{font-size:16.5px;margin-bottom:4px}
 .why-item p{color:var(--muted);font-size:14.5px}
-.focus{margin-top:24px;background:var(--tint);border-radius:12px;padding:16px 20px;color:var(--teal-dd);font-size:15px}
-.focus b{letter-spacing:.06em;font-size:12px;text-transform:uppercase;margin-right:6px}
-.certs{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.steps span{font-size:12.5px;font-weight:700;color:var(--teal-dd);background:var(--tint);padding:3px 9px;border-radius:99px}
+.certs{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;align-items:center}
 .certs small{color:var(--muted);font-size:13.5px;margin-right:4px}
 .certs span{font-size:13.5px;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:99px}
 
@@ -171,14 +125,13 @@ h3{font-size:19px;font-weight:700;margin-bottom:8px;color:var(--ink)}
 .clist{display:grid;gap:14px}
 .citem{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;text-decoration:none;display:flex;gap:16px;align-items:center;transition:border-color .15s}
 a.citem:hover{border-color:var(--teal)}
-.citem .ic{width:44px;height:44px;flex:none}
+.citem .ic{width:44px;height:44px}
 .citem .ic svg{width:22px;height:22px}
 .citem small{display:block;color:var(--teal-d);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px}
 .citem b{font-size:16.5px;font-weight:600;color:var(--ink);word-break:break-word}
 
-footer{background:var(--soft);border-top:1px solid var(--line);color:var(--muted);font-size:13px;padding:26px 0 26px}
-footer .wrap{padding-right:96px}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+footer{background:var(--soft);border-top:1px solid var(--line);color:var(--muted);font-size:13px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;padding-right:96px}
 footer .fb{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700}
 footer .fb svg{width:26px;height:26px}
 .totop{color:var(--teal-d);text-decoration:none;font-weight:600}
@@ -191,7 +144,6 @@ footer .fb svg{width:26px;height:26px}
 @media (max-width:1100px){
   .front{grid-template-columns:1fr;gap:24px}
   .front-result{grid-column:1;margin-top:0}
-  .why{grid-template-columns:1fr 1fr}
 }
 @media (max-width:920px){
   .menu-btn{display:block}
@@ -200,14 +152,11 @@ footer .fb svg{width:26px;height:26px}
   .nav a{padding:14px 4px;border-bottom:1px solid var(--line);font-size:16px}
   .nav a.btn{margin-top:14px;justify-content:center;border-bottom:0}
   .hero-grid,.two,.cgrid{grid-template-columns:1fr;gap:40px}
-  .hero-art{max-width:380px}
-  .flow{grid-template-columns:1fr;gap:12px}
-  .flow-arrow{transform:rotate(90deg)}
+  .hero-art{max-width:340px}
+  .fit,.sectors{grid-template-columns:1fr}
   .front-cols{grid-template-columns:1fr 1fr}
-  .method{grid-template-columns:1fr 1fr}
-  .sectors{grid-template-columns:1fr}
-  .ps-row{grid-template-columns:1fr;gap:8px}
-  .ps-arrow{transform:rotate(90deg);height:28px}
+  .photo{max-width:460px}
+  .photo img{aspect-ratio:4/3}
 }
 @media (max-width:600px){
   :root{--hh:64px}
@@ -217,10 +166,9 @@ footer .fb svg{width:26px;height:26px}
   .brand svg{width:36px;height:36px}
   .brand b{font-size:18px}
   .front{padding:24px}
-  .front-cols,.method,.why,.principles{grid-template-columns:1fr}
-  .photo .badge{left:12px;bottom:-18px}
-  .matrix th,.matrix td{padding:14px}
+  .front-cols,.why{grid-template-columns:1fr}
   .wa-float{right:16px;bottom:16px;width:54px;height:54px}
+  footer .wrap{padding-right:70px}
 }
 </style>
 </head>
@@ -241,6 +189,9 @@ footer .fb svg{width:26px;height:26px}
       <path d="M40 21 L24 29 L24 45 L40 37 Z" fill="url(#gR)"/>
     </symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></g></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></g></symbol>
   </defs>
 </svg>
 
@@ -251,123 +202,87 @@ footer .fb svg{width:26px;height:26px}
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
     <nav class="nav" id="nav">
-      <a href="#nosotros">Nosotros</a><a href="#frentes">Frentes</a><a href="#oferta">Oferta</a><a href="#sectores">Sectores</a><a href="#porque">Por qué OpenBox</a><a class="btn btn-primary" href="#contacto">Contacto</a>
+      <a href="#enfoque">Enfoque</a><a href="#frentes">Frentes</a><a href="#sectores">Sectores</a><a href="#nosotros">Nosotros</a><a class="btn btn-primary" href="#contacto">Contacto</a>
     </nav>
   </div>
 </div>
 
+<!-- 1. Portada -->
 <header class="hero" id="inicio">
   <div class="wrap">
     <div class="hero-grid">
       <div>
         <div class="eyebrow">Soluciones, servicios y productos de TI</div>
         <h1>Tecnología que se <em>ordena</em>, se <em>construye</em> y se <em>usa</em></h1>
-        <p class="sub">Ingeniería y transformación digital para entidades públicas, sector financiero y empresas privadas. Ordenamos, construimos y acompañamos la apropiación de la tecnología.</p>
+        <p class="sub">Ingeniería y transformación digital para entidades públicas, sector financiero y empresas privadas.</p>
         <div class="btns">
           <a class="btn btn-primary" href="#contacto">Conversemos <svg><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-outline" href="#frentes">Ver frentes de trabajo</a>
-        </div>
-        <div class="fronts-strip">
-          <span><b>01</b> Arquitectura y Soberanía Tecnológica</span>
-          <span><b>02</b> Software, Datos e IA</span>
-          <span><b>03</b> Innovación</span>
+          <a class="btn btn-outline" href="#enfoque">Cómo trabajamos</a>
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 420 380">
+        <svg viewBox="0 0 420 360">
           <defs>
             <radialGradient id="glow" cx="50%" cy="40%" r="50%"><stop offset="0" stop-color="#5eead4" stop-opacity=".45"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
           </defs>
-          <ellipse cx="210" cy="150" rx="170" ry="120" fill="url(#glow)"/>
+          <ellipse cx="210" cy="130" rx="170" ry="120" fill="url(#glow)"/>
           <g stroke="#12aa99" stroke-opacity=".5" stroke-width="1.5">
-            <line x1="210" y1="150" x2="95" y2="70"/><line x1="210" y1="150" x2="325" y2="70"/><line x1="210" y1="150" x2="210" y2="34"/>
-            <line x1="95" y1="70" x2="210" y2="34"/><line x1="210" y1="34" x2="325" y2="70"/>
+            <line x1="210" y1="130" x2="95" y2="50"/><line x1="210" y1="130" x2="325" y2="50"/><line x1="210" y1="130" x2="210" y2="18"/>
+            <line x1="95" y1="50" x2="210" y2="18"/><line x1="210" y1="18" x2="325" y2="50"/>
           </g>
-          <g fill="#12aa99"><circle cx="95" cy="70" r="8"/><circle cx="325" cy="70" r="8"/><circle cx="210" cy="34" r="9"/></g>
-          <g font-family="Inter,Arial" font-size="13" font-weight="800" fill="#152847" text-anchor="middle" letter-spacing="1">
-            <text x="95" y="50">ORDENAR</text><text x="210" y="14">CONSTRUIR</text><text x="325" y="50">APROPIAR</text>
-          </g>
-          <path d="M120 190 L210 145 L150 105 L60 150 Z" fill="#60a5fa"/>
-          <path d="M300 190 L210 145 L270 105 L360 150 Z" fill="#5eead4"/>
-          <path d="M120 190 L210 145 L300 190 L210 235 Z" fill="#152847"/>
-          <path d="M120 190 L210 235 L210 345 L120 300 Z" fill="url(#gL)"/>
-          <path d="M300 190 L210 235 L210 345 L300 300 Z" fill="url(#gR)"/>
-          <path d="M210 235 L210 345" stroke="#ffffff" stroke-opacity=".3"/>
+          <g fill="#12aa99"><circle cx="95" cy="50" r="8"/><circle cx="325" cy="50" r="8"/><circle cx="210" cy="18" r="9"/></g>
+          <path d="M120 170 L210 125 L150 85 L60 130 Z" fill="#60a5fa"/>
+          <path d="M300 170 L210 125 L270 85 L360 130 Z" fill="#5eead4"/>
+          <path d="M120 170 L210 125 L300 170 L210 215 Z" fill="#152847"/>
+          <path d="M120 170 L210 215 L210 325 L120 280 Z" fill="url(#gL)"/>
+          <path d="M300 170 L210 215 L210 325 L300 280 Z" fill="url(#gR)"/>
+          <path d="M210 215 L210 325" stroke="#ffffff" stroke-opacity=".3"/>
         </svg>
       </div>
     </div>
   </div>
 </header>
 
-<section id="reto" class="bg-soft">
+<!-- 2. El reto y cómo lo resolvemos -->
+<section id="enfoque" class="bg-soft">
   <div class="wrap">
-    <div class="eyebrow">Del problema a la solución</div>
+    <div class="eyebrow">Nuestro enfoque</div>
     <h2>Se invierte en tecnología, pero no siempre genera el valor esperado</h2>
-    <p class="lead">Atacamos las tres causas más comunes con un frente de trabajo para cada una.</p>
-    <div class="ps">
-      <div class="ps-row">
-        <div class="ps-card prob"><small>Tecnología desalineada</small><p>No responde a la estrategia ni a cómo opera la organización.</p></div>
-        <div class="ps-arrow"><svg><use href="#i-arrow"/></svg></div>
-        <div class="ps-card sol"><small>Ordenar</small><h3>Arquitectura, gobierno de TI e IA y soberanía tecnológica</h3></div>
+    <p class="lead">Atendemos las tres causas más comunes con un frente para cada una. Puede empezar por el que más necesite: los tres se complementan.</p>
+    <div class="fit">
+      <div class="fit-card">
+        <div class="fit-prob"><small>Desalineada</small><p>La tecnología no responde a la estrategia ni a cómo opera la organización.</p></div>
+        <div class="fit-sol"><div class="ic"><svg><use href="#i-layers"/></svg></div><div><div class="num">01 · Ordenar</div><h3>Arquitectura y soberanía tecnológica</h3><p>Arquitectura, gobierno de TI e IA y menor dependencia de proveedores.</p></div></div>
       </div>
-      <div class="ps-row">
-        <div class="ps-card prob"><small>Tecnología desconectada</small><p>Sistemas aislados, datos poco confiables y procesos manuales.</p></div>
-        <div class="ps-arrow"><svg><use href="#i-arrow"/></svg></div>
-        <div class="ps-card sol"><small>Construir</small><h3>APIs, datos listos para IA y automatización inteligente con IA</h3></div>
+      <div class="fit-card">
+        <div class="fit-prob"><small>Desconectada</small><p>Sistemas aislados, datos poco confiables y procesos manuales.</p></div>
+        <div class="fit-sol"><div class="ic"><svg><use href="#i-code"/></svg></div><div><div class="num">02 · Construir</div><h3>Software, datos e IA</h3><p>APIs, datos listos para IA y automatización inteligente.</p></div></div>
       </div>
-      <div class="ps-row">
-        <div class="ps-card prob"><small>Tecnología sin adopción</small><p>Soluciones que las personas no usan o no aprovechan.</p></div>
-        <div class="ps-arrow"><svg><use href="#i-arrow"/></svg></div>
-        <div class="ps-card sol"><small>Apropiar</small><h3>Innovación, gestión del cambio y formación de equipos</h3></div>
+      <div class="fit-card">
+        <div class="fit-prob"><small>Sin adopción</small><p>Soluciones que las personas no usan o no aprovechan.</p></div>
+        <div class="fit-sol"><div class="ic"><svg><use href="#i-bulb"/></svg></div><div><div class="num">03 · Apropiar</div><h3>Innovación</h3><p>Gestión del cambio y formación de equipos.</p></div></div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="nosotros">
-  <div class="wrap two">
-    <div>
-      <div class="eyebrow">Quiénes somos</div>
-      <h2>Tecnología alineada, integrada y adoptada</h2>
-      <p class="lead">OpenBox Innova es una empresa colombiana de ingeniería y transformación digital. Acompañamos a entidades públicas, al sector financiero y a empresas privadas para que su tecnología esté alineada con la estrategia, funcione de forma integrada y sea adoptada por las personas que la usan.</p>
-      <div class="principles">
-        <div class="principle"><div class="n">01</div><h3>Enfoque en resultados</h3><p>Cada proyecto deja capacidades en operación, no solo documentos.</p></div>
-        <div class="principle"><div class="n">02</div><h3>Transferir conocimiento</h3><p>Formamos a los equipos del cliente para operar y evolucionar las soluciones.</p></div>
-        <div class="principle"><div class="n">03</div><h3>Visión integral</h3><p>Combinamos estrategia, ingeniería y gestión de las personas.</p></div>
-        <div class="principle"><div class="n">04</div><h3>Experiencia desde la entidad</h3><p>Nuestro equipo directivo ha liderado la tecnología en organizaciones públicas vigiladas.</p></div>
-      </div>
-    </div>
-    <div class="photo">
-      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1100&q=70" alt="Equipo de trabajo en una sesión de proyecto" loading="lazy">
-      <div class="badge"><b>3 frentes</b><span>Ordenar · Construir<br>· Apropiar</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="frentes" class="bg-soft">
+<!-- 3. Los 3 frentes en detalle -->
+<section id="frentes">
   <div class="wrap">
-    <div class="eyebrow">Cómo trabajamos</div>
-    <h2>Ordenar, construir y apropiar</h2>
-    <p class="lead">Cada cliente puede iniciar por el frente que más necesite. Los tres se complementan.</p>
-    <div class="flow">
-      <div class="flow-step"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div><div class="num">01 · ORDENAR</div><p>Arquitectura, gobierno de TI e IA y soberanía tecnológica.</p></div>
-      <div class="flow-arrow"><svg><use href="#i-arrow"/></svg></div>
-      <div class="flow-step"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div><div class="num">02 · CONSTRUIR</div><p>Integración por APIs, datos listos para IA, RPA e inteligencia artificial.</p></div>
-      <div class="flow-arrow"><svg><use href="#i-arrow"/></svg></div>
-      <div class="flow-step"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div><div class="num">03 · APROPIAR</div><p>Innovación, adopción de las soluciones y formación de equipos.</p></div>
-    </div>
+    <div class="eyebrow">Qué ofrecemos</div>
+    <h2>Productos, servicios y soluciones por frente</h2>
+    <p class="lead">Empiece con un producto de alcance definido y crezca hacia un servicio a la medida o una solución integral.</p>
 
     <article class="front">
       <div class="front-head">
         <div class="num">Frente 01 · Ordenar</div>
         <h3>Arquitectura Empresarial, Gobierno y Soberanía Tecnológica</h3>
         <p class="tag">Un modelo que se usa, no solo un documento.</p>
-        <p class="solves"><b>Qué resolvemos:</b> tecnología poco alineada con la estrategia, alta dependencia de proveedores críticos y requisitos de Gobierno Digital y de uso de IA por cumplir.</p>
       </div>
       <div class="front-cols">
-        <div class="front-col"><h4><i></i>Productos</h4><ul><li>Diagnóstico de arquitectura empresarial</li><li>Diagnóstico de madurez en Gobierno Digital</li><li>Diagnóstico de dependencia de proveedores</li></ul></div>
-        <div class="front-col"><h4><i></i>Servicios</h4><ul><li>Arquitectura actual y objetivo</li><li>Modelos de operación y gobierno de TI</li><li>Gobierno de IA y agentes</li><li>Soberanía tecnológica y salida de proveedores</li></ul></div>
-        <div class="front-col"><h4><i></i>Soluciones</h4><ul><li>Hoja de ruta de transformación digital</li><li>Tablero de seguimiento del portafolio de TI</li></ul></div>
+        <div class="front-col"><h4><i></i>Productos</h4><div class="kind">Entrada rápida</div><ul><li>Diagnóstico de arquitectura empresarial</li><li>Diagnóstico de madurez en Gobierno Digital</li><li>Diagnóstico de dependencia de proveedores</li></ul></div>
+        <div class="front-col"><h4><i></i>Servicios</h4><div class="kind">A la medida</div><ul><li>Arquitectura actual y objetivo</li><li>Modelos de operación y gobierno de TI</li><li>Gobierno de IA y agentes</li><li>Soberanía tecnológica y salida de proveedores</li></ul></div>
+        <div class="front-col"><h4><i></i>Soluciones</h4><div class="kind">Proyecto integral</div><ul><li>Hoja de ruta de transformación digital</li><li>Tablero de seguimiento del portafolio de TI</li></ul></div>
       </div>
       <p class="front-result"><b>Resultados</b> Hoja de ruta priorizada, gobierno de TI e IA en funcionamiento y menor dependencia de proveedores.</p>
     </article>
@@ -377,12 +292,11 @@ footer .fb svg{width:26px;height:26px}
         <div class="num">Frente 02 · Construir</div>
         <h3>Software, Datos, RPA e IA</h3>
         <p class="tag">Sistemas conectados, datos confiables y procesos que fluyen.</p>
-        <p class="solves"><b>Qué resolvemos:</b> sistemas aislados, datos poco confiables y procesos manuales que podrían automatizarse de punta a punta.</p>
       </div>
       <div class="front-cols">
-        <div class="front-col"><h4><i></i>Productos</h4><ul><li>Diagnóstico de integraciones</li><li>Diagnóstico de datos listos para IA</li><li>Oportunidades de automatización inteligente</li><li>Piloto de IA sobre un caso de uso</li></ul></div>
-        <div class="front-col"><h4><i></i>Servicios</h4><ul><li>Interoperabilidad e integración por APIs</li><li>Datos listos para IA: gobierno, calidad y apertura</li><li>Tableros y analítica</li><li>RPA y automatización de procesos</li></ul></div>
-        <div class="front-col"><h4><i></i>Soluciones</h4><ul><li>Automatización inteligente con IA</li><li>Automatización documental con IA</li><li>Modernización de integraciones legadas</li></ul></div>
+        <div class="front-col"><h4><i></i>Productos</h4><div class="kind">Entrada rápida</div><ul><li>Diagnóstico de integraciones</li><li>Diagnóstico de datos listos para IA</li><li>Oportunidades de automatización inteligente</li><li>Piloto de IA sobre un caso de uso</li></ul></div>
+        <div class="front-col"><h4><i></i>Servicios</h4><div class="kind">A la medida</div><ul><li>Interoperabilidad e integración por APIs</li><li>Gobierno, calidad y apertura de datos</li><li>Tableros y analítica</li><li>RPA y automatización de procesos</li></ul></div>
+        <div class="front-col"><h4><i></i>Soluciones</h4><div class="kind">Proyecto integral</div><ul><li>Automatización inteligente con IA</li><li>Automatización documental con IA</li><li>Modernización de integraciones legadas</li></ul></div>
       </div>
       <p class="front-result"><b>Resultados</b> Sistemas mejor integrados, datos más confiables y procesos con menos carga operativa.</p>
     </article>
@@ -392,50 +306,21 @@ footer .fb svg{width:26px;height:26px}
         <div class="num">Frente 03 · Apropiar</div>
         <h3>Innovación</h3>
         <p class="tag">La parte humana de la tecnología.</p>
-        <p class="solves"><b>Qué resolvemos:</b> soluciones con baja adopción, retos sin una metodología para abordarlos y equipos que necesitan nuevas capacidades.</p>
       </div>
       <div class="front-cols">
-        <div class="front-col"><h4><i></i>Productos</h4><ul><li>Sprint de innovación: Clarificar – Idear – Diseñar – Implementar</li><li>Academia OpenBox: IA, datos, innovación y liderazgo digital</li></ul></div>
-        <div class="front-col"><h4><i></i>Servicios</h4><ul><li>Laboratorio de innovación</li><li>Gestión del cambio</li><li>Estrategias de uso y apropiación</li></ul></div>
-        <div class="front-col"><h4><i></i>Soluciones</h4><ul><li>Programa de cultura de innovación para la organización</li></ul></div>
+        <div class="front-col"><h4><i></i>Productos</h4><div class="kind">Entrada rápida</div><ul><li>Sprint de innovación</li><li>Academia OpenBox: IA, datos, innovación y liderazgo digital</li></ul></div>
+        <div class="front-col"><h4><i></i>Servicios</h4><div class="kind">A la medida</div><ul><li>Laboratorio de innovación</li><li>Gestión del cambio</li><li>Estrategias de uso y apropiación</li></ul></div>
+        <div class="front-col"><h4><i></i>Soluciones</h4><div class="kind">Proyecto integral</div><ul><li>Programa de cultura de innovación para la organización</li></ul></div>
       </div>
       <p class="front-result"><b>Resultados</b> Mayor adopción de las soluciones, retos abordados con método y equipos con nuevas capacidades.</p>
     </article>
   </div>
 </section>
 
-<section id="oferta">
-  <div class="wrap">
-    <div class="eyebrow">Qué ofrecemos</div>
-    <h2>Productos, servicios y soluciones por frente</h2>
-    <p class="lead">Empiece con un producto de alcance definido y crezca hacia un servicio o un proyecto integral, a su ritmo.</p>
-    <div class="matrix-wrap">
-    <table class="matrix">
-      <thead><tr><th>Nivel</th><th>Ordenar</th><th>Construir</th><th>Apropiar</th></tr></thead>
-      <tbody>
-        <tr><td><b>Producto</b><span>Entrada rápida y alcance definido</span></td><td>Diagnóstico de arquitectura y dependencia de proveedores</td><td>Diagnóstico de procesos, datos e integraciones</td><td>Sprint de innovación y Academia OpenBox</td></tr>
-        <tr><td><b>Servicio</b><span>Implementación a la medida</span></td><td>Modelo de operación y gobierno de TI e IA</td><td>Integración por APIs y datos listos para IA</td><td>Laboratorio de innovación y gestión del cambio</td></tr>
-        <tr><td><b>Solución</b><span>Proyecto integral</span></td><td>Hoja de ruta y soberanía tecnológica</td><td>Automatización inteligente con IA</td><td>Programa de cultura de innovación</td></tr>
-      </tbody>
-    </table>
-    </div>
-
-    <div style="margin-top:56px">
-      <div class="eyebrow">Método propio de innovación</div>
-      <h2 style="font-size:clamp(24px,2.6vw,30px)">Clarificar · Idear · Diseñar · Implementar</h2>
-      <div class="method">
-        <div class="mstep"><div class="n">1</div><h3>Clarificar</h3><p>Entendemos el reto, el contexto y a quién afecta.</p></div>
-        <div class="mstep"><div class="n">2</div><h3>Idear</h3><p>Generamos alternativas con el equipo del cliente.</p></div>
-        <div class="mstep"><div class="n">3</div><h3>Diseñar</h3><p>Prototipamos y validamos la mejor opción.</p></div>
-        <div class="mstep"><div class="n">4</div><h3>Implementar</h3><p>La llevamos a operación y medimos su adopción.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
+<!-- 4. Sectores -->
 <section id="sectores" class="bg-soft">
   <div class="wrap">
-    <div class="eyebrow">Sectores que atendemos</div>
+    <div class="eyebrow">Sectores</div>
     <h2>A quién acompañamos</h2>
     <div class="sectors">
       <div class="sector"><img src="https://images.unsplash.com/photo-1568632234157-ce7aecd03d0d?auto=format&fit=crop&w=1100&q=70" alt="Vista de Bogotá con los cerros orientales" loading="lazy">
@@ -443,32 +328,39 @@ footer .fb svg{width:26px;height:26px}
         <ul><li>Arquitectura y Gobierno Digital</li><li>Soberanía tecnológica</li><li>Interoperabilidad y datos</li><li>Uso y apropiación</li></ul></div></div>
       <div class="sector"><img src="https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=1100&q=70" alt="Persona usando banca digital en el móvil y el portátil" loading="lazy">
         <div class="body"><h3>Financiero</h3><p class="who">Entidades vigiladas, cooperativas y fondos.</p>
-        <ul><li>Gobierno de TI e IA</li><li>Integración y datos</li><li>Automatización con IA y RPA</li><li>Requerimientos regulatorios</li></ul></div></div>
+        <ul><li>Gobierno de TI e IA</li><li>Finanzas abiertas e integración</li><li>Automatización con IA y RPA</li><li>Requerimientos regulatorios</li></ul></div></div>
       <div class="sector"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1100&q=70" alt="Equipo de trabajo colaborando con portátiles" loading="lazy">
         <div class="body"><h3>Privado</h3><p class="who">Medianas y grandes empresas.</p>
-        <ul><li>Modelos de operación</li><li>Automatización inteligente</li><li>Datos e IA</li><li>Innovación</li></ul></div></div>
+        <ul><li>Modelos de operación</li><li>Automatización inteligente</li><li>Datos e IA</li><li>Cultura de innovación</li></ul></div></div>
     </div>
   </div>
 </section>
 
-<section id="porque">
-  <div class="wrap">
-    <div class="eyebrow">Por qué OpenBox</div>
-    <h2>Conocemos el problema desde adentro</h2>
-    <div class="why">
-      <div class="why-item"><div class="n">01</div><h3>Experiencia directiva</h3><p>En tecnología en el sector público y financiero.</p></div>
-      <div class="why-item"><div class="n">02</div><h3>Método propio</h3><p>De innovación: Clarificar – Idear – Diseñar – Implementar.</p></div>
-      <div class="why-item"><div class="n">03</div><h3>Respaldo académico</h3><p>En gobernanza tecnológica.</p></div>
-      <div class="why-item"><div class="n">04</div><h3>Reconocimientos</h3><p>Nacionales e internacionales en innovación.</p></div>
+<!-- 5. Quiénes somos y por qué OpenBox -->
+<section id="nosotros">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">Quiénes somos</div>
+      <h2>Conocemos el problema desde adentro</h2>
+      <p class="lead">OpenBox Innova es una empresa colombiana de ingeniería y transformación digital. Combinamos estrategia, ingeniería y gestión de las personas para que la tecnología esté alineada, integrada y adoptada.</p>
+      <div class="why">
+        <div class="why-item"><h3>Experiencia directiva</h3><p>Nuestro equipo ha liderado la tecnología en organizaciones públicas y financieras vigiladas.</p></div>
+        <div class="why-item"><h3>Resultados en operación</h3><p>Cada proyecto deja capacidades funcionando y equipos formados para evolucionarlas.</p></div>
+        <div class="why-item"><h3>Método propio de innovación</h3><div class="steps"><span>Clarificar</span><span>Idear</span><span>Diseñar</span><span>Implementar</span></div></div>
+        <div class="why-item"><h3>Respaldo y reconocimiento</h3><p>Respaldo académico en gobernanza tecnológica y reconocimientos nacionales e internacionales en innovación.</p></div>
+      </div>
+      <div class="certs"><small>Certificaciones del equipo:</small><span>TOGAF</span><span>ITIL</span><span>ISO 27001</span><span>PMP</span><span>Scrum</span></div>
     </div>
-    <p class="focus"><b>Nuestro foco</b> Arquitectura, soberanía tecnológica, integración, datos listos para IA, automatización inteligente con IA e innovación.</p>
-    <div class="certs"><small>Certificaciones del equipo:</small><span>TOGAF</span><span>ITIL</span><span>ISO 27001</span><span>PMP</span><span>Scrum</span></div>
+    <div class="photo">
+      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1000&q=70" alt="Equipo de trabajo en una sesión de proyecto" loading="lazy">
+    </div>
   </div>
 </section>
 
+<!-- 6. Contacto -->
 <section id="contacto" class="bg-soft">
   <div class="wrap">
-    <div class="eyebrow">Conversemos</div>
+    <div class="eyebrow">Contacto</div>
     <h2>Conversemos sobre los retos tecnológicos de su organización</h2>
     <p class="lead">Cuéntenos por cuál frente quiere empezar y le proponemos el primer paso.</p>
     <div class="cgrid">
@@ -489,7 +381,7 @@ footer .fb svg{width:26px;height:26px}
 <footer>
   <div class="wrap">
     <div class="fb"><svg><use href="#logo"/></svg>OpenBox Innova SAS</div>
-    <span>© 2026 OpenBox Innova SAS · Bogotá, Colombia · openboxinnova.com</span>
+    <span>© 2026 OpenBox Innova SAS · openboxinnova.com</span>
     <a class="totop" href="#inicio">↑ Volver arriba</a>
     <span class="credit">Fotografías: Unsplash</span>
   </div>
