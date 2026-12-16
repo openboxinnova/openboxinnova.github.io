@@ -95,7 +95,7 @@ h3{font-size:19px;font-weight:700;margin-bottom:8px;color:var(--ink)}
 .certs small{color:var(--muted);font-size:13.5px;margin-right:4px}
 .allies{margin-top:36px}
 .allies h3{font-size:17px;color:var(--ink);margin-bottom:14px}
-.allies-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.allies-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .ally{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
 .ally strong{display:block;font-size:16px;color:var(--teal-dd);margin-bottom:4px}
 .ally p{color:var(--muted);font-size:14.5px}
