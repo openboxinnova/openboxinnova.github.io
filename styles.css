@@ -93,6 +93,16 @@ h3{font-size:19px;font-weight:700;margin-bottom:8px;color:var(--ink)}
 .why-item p{color:var(--muted);font-size:14.5px}
 .certs{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;align-items:center}
 .certs small{color:var(--muted);font-size:13.5px;margin-right:4px}
+.allies{margin-top:36px}
+.allies h3{font-size:17px;color:var(--ink);margin-bottom:14px}
+.allies-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ally{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.ally strong{display:block;font-size:16px;color:var(--teal-dd);margin-bottom:4px}
+.ally p{color:var(--muted);font-size:14.5px}
+.ally-logo{height:56px;display:flex;align-items:center;margin-bottom:10px}
+.ally-logo img{display:block;height:auto;max-width:100%}
+.ally-logo strong{margin:0;font-size:19px}
+@media(max-width:760px){.allies-grid{grid-template-columns:1fr}}
 .certs span{font-size:13.5px;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:99px}
 
 /* contact */
