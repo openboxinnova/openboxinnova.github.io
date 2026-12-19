@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://openboxinnova.com/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://openboxinnova.com/gobierno-tecnologia.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://openboxinnova.com/gobierno-datos-ia.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://openboxinnova.com/innovacion-adopcion.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://openboxinnova.com/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://openboxinnova.com/gobierno-tecnologia.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://openboxinnova.com/gobierno-datos-ia.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://openboxinnova.com/innovacion-adopcion.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://openboxinnova.com/peti-petd.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://openboxinnova.com/interventoria-ti.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://openboxinnova.com/gobierno-de-datos.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://openboxinnova.com/gobierno-de-ia.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://openboxinnova.com/finanzas-abiertas.html</loc><lastmod>2026-12-19</lastmod></url>
 </urlset>
